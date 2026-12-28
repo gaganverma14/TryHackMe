@@ -1,4 +1,4 @@
-# TryHackMe: Easy Peasy — Full Lab Writeup
+# TryHackMe: Easy Peasy
 
 | Field | Details |
 |---|---|
