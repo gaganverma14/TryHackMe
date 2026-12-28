@@ -1,4 +1,4 @@
-# TryHackMe: Easy Peasy — Lab Answers
+# TryHackMe: Easy Peasy
 
 **Room URL:** [https://tryhackme.com/room/easypeasyctf](https://tryhackme.com/room/easypeasyctf)
 
