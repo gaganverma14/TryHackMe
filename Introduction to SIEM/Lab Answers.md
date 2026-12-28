@@ -1,4 +1,4 @@
-# TryHackMe: Introduction to SIEM — Lab Answers
+# TryHackMe: Introduction to SIEM
 
 **Room URL:** <https://tryhackme.com/room/introtosiem>
 
