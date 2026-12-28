@@ -1,4 +1,4 @@
-# TryHackMe: Intro to Digital Forensics — Lab Answers
+# TryHackMe: Intro to Digital Forensics
 
 | Field | Details |
 |---|---|
