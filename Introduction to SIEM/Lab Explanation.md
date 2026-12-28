@@ -1,4 +1,4 @@
-# TryHackMe: Introduction to SIEM — Lab Explanation
+# TryHackMe: Introduction to SIEM
 
 | Field | Details |
 |---|---|
