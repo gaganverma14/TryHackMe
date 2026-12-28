@@ -6,7 +6,7 @@
 
 ## Task 1: Enumeration through Nmap
 
-| # | Question | Answer |
+|  | Question | Answer |
 |---|---|---|
 | 1 | How many ports are open? | `3` |
 | 2 | What is the version of nginx? | `1.16.1` |
@@ -16,7 +16,7 @@
 
 ## Task 2: Compromising the Machine
 
-| # | Question | Answer |
+|  | Question | Answer |
 |---|---|---|
 | 1 | Using GoBuster, find flag 1. | `flag{f1rs7_fl4g}` |
 | 2 | Further enumerate the machine, what is flag 2? | `flag{1m_s3c0nd_fl4g}` |
